@@ -1,0 +1,8 @@
+#MANAS DESHMUKH 25ET0165
+
+
+
+
+
+#AREA OF RECTANGLE
+def area_rectangle
